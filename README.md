@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Shift — 把折腾变成顺手的工具" width="100%" />
-</p>
+<h2>你好，我是 Shift 👋</h2>
 
-## 你好，我是 Shift 👋
+**把折腾变成顺手的工具。**
 
 喜欢把硬件、系统和每天都会用到的小流程，做成**本地优先、顺手好用**的小工具。
 
